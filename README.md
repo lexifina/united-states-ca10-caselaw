@@ -1,6 +1,6 @@
 # US case law: the United States Court of Appeals for the Tenth Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Tenth Circuit, United States, which global-law reads at `united-states/ca10/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Tenth Circuit, United States, which global-law reads at `united-states/federal/ca10/caselaw/`.
 
 Every published opinion of the United States Court of Appeals for the Tenth Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 42,623 decisions from 1929-06-05 to the end of the source.
